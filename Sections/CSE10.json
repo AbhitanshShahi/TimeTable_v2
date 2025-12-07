@@ -1,0 +1,241 @@
+{
+    "section": "CSE-10",
+    "schedule": {
+        "Monday": [
+            {
+                "time": "11:00 - 12:00",
+                "room": "C25-A-304(L)",
+                "subject": "OS",
+                "code": "OS",
+                "prof": "",
+                "type": "Lecture"
+            },
+            {
+                "time": "12:00 - 01:00",
+                "room": "C25-A-304(L)",
+                "subject": "OOPJ(L)",
+                "code": "OOPJ(L)",
+                "prof": "",
+                "type": "Lab"
+            },
+            {
+                "time": "01:00 - 02:00",
+                "room": "C25-A-304(L)",
+                "subject": "OOPJ(L)",
+                "code": "OOPJ(L)",
+                "prof": "",
+                "type": "Lab"
+            },
+            {
+                "time": "04:00 - 05:00",
+                "room": "C25-A-209",
+                "subject": "COA",
+                "code": "COA",
+                "prof": "",
+                "type": "Lecture"
+            },
+            {
+                "time": "05:00 - 06:00",
+                "room": "C25-A-209",
+                "subject": "DM",
+                "code": "DM",
+                "prof": "",
+                "type": "Lecture"
+            }
+        ],
+        "Tuesday": [
+            {
+                "time": "09:00 - 10:00",
+                "room": "C25-A-314",
+                "subject": "ED|IOC|OB",
+                "code": "ED|IOC|OB",
+                "prof": "",
+                "type": "Lecture"
+            },
+            {
+                "time": "10:00 - 11:00",
+                "room": "C25-A-314",
+                "subject": "OOPJ",
+                "code": "OOPJ",
+                "prof": "",
+                "type": "Lecture"
+            },
+            {
+                "time": "11:00 - 12:00",
+                "room": "C25-B-201",
+                "subject": "DM",
+                "code": "DM",
+                "prof": "",
+                "type": "Lecture"
+            },
+            {
+                "time": "12:00 - 01:00",
+                "room": "C25-B-201",
+                "subject": "OS",
+                "code": "OS",
+                "prof": "",
+                "type": "Lecture"
+            },
+            {
+                "time": "01:00 - 02:00",
+                "room": "C25-B-201",
+                "subject": "COA",
+                "code": "COA",
+                "prof": "",
+                "type": "Lecture"
+            }
+        ],
+        "Wednesday": [
+            {
+                "time": "08:00 - 09:00",
+                "room": "C25-A-318",
+                "subject": "COA",
+                "code": "COA",
+                "prof": "",
+                "type": "Lecture"
+            },
+            {
+                "time": "09:00 - 10:00",
+                "room": "C25-A-318",
+                "subject": "DM",
+                "code": "DM",
+                "prof": "",
+                "type": "Lecture"
+            },
+            {
+                "time": "10:00 - 11:00",
+                "room": "C25-A-318",
+                "subject": "DBMS",
+                "code": "DBMS",
+                "prof": "",
+                "type": "Lecture"
+            },
+            {
+                "time": "11:00 - 12:00",
+                "room": "C25-A-318",
+                "subject": "OOPJ",
+                "code": "OOPJ",
+                "prof": "",
+                "type": "Lecture"
+            },
+            {
+                "time": "12:00 - 01:00",
+                "room": "C25-B-102(L)",
+                "subject": "DBMS(L)",
+                "code": "DBMS(L)",
+                "prof": "",
+                "type": "Lab"
+            },
+            {
+                "time": "01:00 - 02:00",
+                "room": "C25-B-102(L)",
+                "subject": "DBMS(L)",
+                "code": "DBMS(L)",
+                "prof": "",
+                "type": "Lab"
+            }
+        ],
+        "Thursday": [
+            {
+                "time": "08:00 - 09:00",
+                "room": "C25-A-007",
+                "subject": "DM",
+                "code": "DM",
+                "prof": "",
+                "type": "Lecture"
+            },
+            {
+                "time": "09:00 - 10:00",
+                "room": "C25-A-102(L)",
+                "subject": "VT(L)",
+                "code": "VT(L)",
+                "prof": "",
+                "type": "Lab"
+            },
+            {
+                "time": "10:00 - 11:00",
+                "room": "C25-A-102(L)",
+                "subject": "VT(L)",
+                "code": "VT(L)",
+                "prof": "",
+                "type": "Lab"
+            },
+            {
+                "time": "11:00 - 12:00",
+                "room": "C25-A-118",
+                "subject": "DBMS",
+                "code": "DBMS",
+                "prof": "",
+                "type": "Lecture"
+            },
+            {
+                "time": "12:00 - 01:00",
+                "room": "C25-A-118",
+                "subject": "OS",
+                "code": "OS",
+                "prof": "",
+                "type": "Lecture"
+            },
+            {
+                "time": "01:00 - 02:00",
+                "room": "C25-A-118",
+                "subject": "ED|IOC|OB",
+                "code": "ED|IOC|OB",
+                "prof": "",
+                "type": "Lecture"
+            }
+        ],
+        "Friday": [
+            {
+                "time": "09:00 - 10:00",
+                "room": "C25-B-104(L)",
+                "subject": "OS(L)",
+                "code": "OS(L)",
+                "prof": "",
+                "type": "Lab"
+            },
+            {
+                "time": "10:00 - 11:00",
+                "room": "C25-B-104(L)",
+                "subject": "OS(L)",
+                "code": "OS(L)",
+                "prof": "",
+                "type": "Lab"
+            },
+            {
+                "time": "11:00 - 12:00",
+                "room": "C25-B-319",
+                "subject": "DBMS",
+                "code": "DBMS",
+                "prof": "",
+                "type": "Lecture"
+            },
+            {
+                "time": "12:00 - 01:00",
+                "room": "C25-B-319",
+                "subject": "ED|IOC|OB",
+                "code": "ED|IOC|OB",
+                "prof": "",
+                "type": "Lecture"
+            },
+            {
+                "time": "03:00 - 04:00",
+                "room": "C25-A-010",
+                "subject": "COA",
+                "code": "COA",
+                "prof": "",
+                "type": "Lecture"
+            },
+            {
+                "time": "04:00 - 05:00",
+                "room": "C25-A-010",
+                "subject": "OOPJ",
+                "code": "OOPJ",
+                "prof": "",
+                "type": "Lecture"
+            }
+        ],
+        "Saturday": [],
+        "Sunday": []
+    }
+}
